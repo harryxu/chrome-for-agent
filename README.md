@@ -4,6 +4,8 @@
 
 It is essentially a startup launcher script for Google Chrome, packaged as a macOS application to provide a standalone icon in the Dock and `Cmd + Tab` switcher, distinguishing it from your daily Chrome browser.
 
+![screenshot](screen.jpg)
+
 ---
 
 ## Prerequisites
@@ -34,7 +36,7 @@ Once launched, verify the debugging endpoint via browser or terminal:
 curl http://localhost:9222/json
 ```
 
-## Configuring MCP for Your Agent
+### Configuring MCP for Your Agent
 
 Ensure `--browser-url=http://127.0.0.1:9222` is set in your MCP launch arguments.
 

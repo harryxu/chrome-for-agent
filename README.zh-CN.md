@@ -4,6 +4,8 @@
 
 它实质上只是一个Chrome浏览器的启动脚本，封装成 macOS 应用的目的是为了可以有一个独立的应用图标在 Dock 及 `Cmd + Tab` 中显示，与日常使用的Chrome浏览器进行区分。
 
+![screenshot](screen.jpg)
+
 ---
 
 ## 前置要求
@@ -34,7 +36,7 @@
 curl http://localhost:9222/json
 ```
 
-## 为你的agent 配置MCP
+### 为你的agent 配置MCP
 
 确保在启动MCP的参数中设置了 `--browser-url=http://127.0.0.1:9222`  。
 
