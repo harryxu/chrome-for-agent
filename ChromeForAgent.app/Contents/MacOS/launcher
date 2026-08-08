@@ -1,0 +1,13 @@
+#!/bin/bash
+
+USER_DATA_DIR="$HOME/.gemini/antigravity-browser-profile"
+
+DEBUG_PORT=9222
+
+CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+
+exec arch -arm64 "$CHROME_PATH" \
+  --remote-debugging-port=$DEBUG_PORT \
+  --user-data-dir="$USER_DATA_DIR" \
+  --no-first-run \
+  --no-default-browser-check
