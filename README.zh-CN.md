@@ -1,4 +1,3 @@
-
 # ChromeForAgent
 
 `ChromeForAgent.app` 是一个为 AI Agent / MCP（Model Context Protocol）自动化测试与调试封装的 macOS 应用。
@@ -51,3 +50,9 @@ curl http://localhost:9222/json
   }
 }
 ```
+
+---
+
+## 图标来源
+
+应用图标来自于 [Dashboard Icons - Chrome DevTools](https://dashboardicons.com/icons/chrome-devtools)。

@@ -50,3 +50,9 @@ Example Antigravity MCP configuration:
   }
 }
 ```
+
+---
+
+## Icon Credit
+
+App icon obtained from [Dashboard Icons - Chrome DevTools](https://dashboardicons.com/icons/chrome-devtools).
