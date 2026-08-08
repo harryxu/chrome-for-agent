@@ -1,3 +1,4 @@
+
 # ChromeForAgent
 
 `ChromeForAgent.app` 是一个为 AI Agent / MCP（Model Context Protocol）自动化测试与调试封装的 macOS 应用。
@@ -11,17 +12,6 @@
 - **独立应用图标**：在 Dock 和应用切换器（`Cmd + Tab`）中拥有独立的应用图标与进程名称。
 - **专有 Profile**：使用隔离的数据目录 `~/Library/Application Support/Google/Chrome/profile-ChromeForAgent`。
 - **MCP 远程调试**：默认在 `9222` 端口开启 Chrome Remote Debugging。
-
----
-
-## 启动参数说明
-
-启动脚本 `Contents/MacOS/launcher` 使用以下参数运行 Google Chrome：
-
-- `--remote-debugging-port=9222`：启用 Remote Debugging 端口。
-- `--user-data-dir=$HOME/.gemini/antigravity-browser-profile`：指定独立的 Chrome 用户数据目录。
-- `--no-first-run`：跳过首次运行引导。
-- `--no-default-browser-check`：禁用默认浏览器检测提示。
 
 ---
 
