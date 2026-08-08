@@ -6,6 +6,12 @@ It is essentially a startup launcher script for Google Chrome, packaged as a mac
 
 ---
 
+## Prerequisites
+
+Before using this application, ensure that [Google Chrome](https://www.google.com/chrome/) is installed on your system (typically located at `/Applications/Google Chrome.app`).
+
+---
+
 ## Features
 
 - **Standalone App Icon**: Independent application icon and process name in the Dock and App Switcher (`Cmd + Tab`).

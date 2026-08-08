@@ -6,6 +6,12 @@
 
 ---
 
+## 前置要求
+
+使用本应用前，请确保系统中已安装 [Google Chrome](https://www.google.com/chrome/) 浏览器（默认路径位于 `/Applications/Google Chrome.app`）。
+
+---
+
 ## 特性
 
 - **独立应用图标**：在 Dock 和应用切换器（`Cmd + Tab`）中拥有独立的应用图标与进程名称。
