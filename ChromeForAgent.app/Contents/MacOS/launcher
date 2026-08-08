@@ -1,8 +1,17 @@
 #!/bin/bash
 
-USER_DATA_DIR="$HOME/.gemini/antigravity-browser-profile"
+APP_NAME="ChromeForAgent"
+
+USER_DATA_DIR="$HOME/Library/Application Support/Google/Chrome/profile-$APP_NAME"
 
 DEBUG_PORT=9222
+
+if [ ! -d "$USER_DATA_DIR" ]; then
+    echo "Creating Chrome profile directory:"
+    echo "$USER_DATA_DIR"
+
+    mkdir -p "$USER_DATA_DIR"
+fi
 
 CHROME_PATH="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
 
